@@ -77,7 +77,7 @@ gitFlow 변형방식으로 hotfix, realease 브랜치를 제외하여 개발한�
 
 ```bash
 # 레포지토리 클론
-git clone https://github.com/visvaden7/project_fandom_front.git
+[git clone https://github.com/visvaden7/OTConnection_front.git
 cd project_fandom_back
 
 ```
